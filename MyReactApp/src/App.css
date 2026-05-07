@@ -1,0 +1,38 @@
+.bookCard{
+    width: 300px;
+    display: flex;
+    flex-direction: column;
+    background-color: #f7f7f7;
+    border-radius: 10px;
+    box-shadow: 2px 2px 2px rgb(198, 198, 198);
+    transition: width 1s ;
+}
+
+.bookCard:hover{
+    width: 320px;
+}
+
+
+
+.buyBtn{
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgba(229, 129, 7, 0.852);
+    text-align: center;
+    border: none;
+}
+.carImage{
+
+    transition: width 1s ;
+}
+
+.container{
+    row-gap: 10px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+}
+
+.carDetails{
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    text-align: center;
+}
